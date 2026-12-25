@@ -42,7 +42,7 @@ Now, when you configure specific permissions for your application using the *API
 - Mail.Send: allows the application to send email messages on behalf of the current user. It requires user or admin consent.
 - User.Read.All: allows the application to read the whole list of users in the tenant on behalf of the current user. It requires admin consent
 
-![The *API permissions* page of an application with the following delegated permissions selected: Mail.Send and User.Read.All.](./assets/multi-tenant-applications/multi-tenant-applications-aad-permissions.png)
+![The *API permissions* page of an application with the following delegated permissions selected: Mail.Send and User.Read.All.](../images/add-in-transform/multi-tenant-applications/multi-tenant-applications-aad-permissions.png)
 
 > [!NOTE]
 > You can find additional details about delegated permission in the article [Understanding Azure Active Directory and OAuth 2.0 in the context of SharePoint Online modern development](./understanding-aad-and-oauth-for-spo-modern.md).

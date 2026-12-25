@@ -3,6 +3,7 @@ title: Access SharePoint data from add-ins using the cross-domain library
 description: Access data in a SharePoint website from your add-in by using the cross domain library in SharePoint.
 ms.date: 09/26/2023
 ms.localizationpriority: high
+ms.service: sharepoint
 ---
 
 
